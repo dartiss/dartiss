@@ -1,13 +1,9 @@
 # David Artiss - @dartiss
-Hi, I'm David (he/him/his) 👋🏼 I'm a [WordPress VIP](https://wpvip.com) Customer Success Support Lead.
+Hi, I'm David (he/him/his) 👋🏼 I'm a kick-ass Support Lead, previously at WordPress VIP.
 
-WordPress VIP is the full platform for building, maintaining, scaling, and measuring your content experiences.
+I'm also a [WordPress plugin developer](https://profiles.wordpress.org/dartiss/#content-plugins), [contributor](https://profiles.wordpress.org/dartiss/) and [international speaker](https://artiss.blog/speaking/). I'm passionate about inclusive language and statistics. I'm also a regular, but average, gamer, having played poorly since the 1980s.
 
-![WordPress VIP banner](https://artiss.blog/wp-content/uploads/2020/07/wpvip-linkedin-profile-banner-1.jpg)
-
-I'm a [WordPress plugin developer](https://profiles.wordpress.org/dartiss/#content-plugins), [contributor](https://profiles.wordpress.org/dartiss/) and [international speaker](https://artiss.blog/speaking/). I'm passionate about inclusive language and statistics. I'm also a regular, but average, gamer, having played poorly since the 1980s.
-
-I'm also a massive geek - ask me about all things Apple, Marvel, Star Wars and Star Trek 🖖🏼
+Oh, and I'm a massive geek - ask me about all things Apple, Lego, Marvel, Star Wars and Star Trek 🖖🏼
 
 ![My Github stats](https://github-readme-stats.vercel.app/api?username=dartiss&show_icons=true&bg_color=171e24&text_color=fffffd&title_color=a4885c)
 
